@@ -1,0 +1,5 @@
+# Redis is provided by Testcontainers in integration tests via @DynamicPropertySource
+logging:
+  level:
+    root: WARN
+    com.gateway: DEBUG

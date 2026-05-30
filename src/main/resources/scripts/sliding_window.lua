@@ -1,0 +1,11 @@
+-- Sliding Window (log-based) rate limiting algorithm
+-- To be implemented on Day 3
+--
+-- Args:
+--   KEYS[1]  = Redis key (rl:sw:{identity}:{route})
+--   ARGV[1]  = window size in milliseconds
+--   ARGV[2]  = limit (max requests per window)
+--   ARGV[3]  = current time in milliseconds
+--   ARGV[4]  = unique request ID (for sorted set member)
+--
+-- Returns: {allowed, remaining, retry_after_ms}

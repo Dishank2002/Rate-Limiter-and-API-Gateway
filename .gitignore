@@ -1,0 +1,35 @@
+### Build ###
+target/
+*.class
+*.jar
+*.war
+
+### IDE ###
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+### Logs ###
+*.log
+logs/
+
+### Secrets ###
+.env
+.env.local
+
+### Editor AI tool configs (not part of the project) ###
+.agents/
+.cursor/
+.jetro/
+.github/
+.mcp.json
+.windsurfrules
+AGENT.md
+CLAUDE.md
+
+### Local planning / personal docs ###
+implementation-plan.md
+RESUME_AND_INTERVIEW.md
+data/
+projects/

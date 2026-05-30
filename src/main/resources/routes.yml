@@ -1,0 +1,19 @@
+rate-limiter:
+  routes:
+    - path: /api/v1/search
+      algorithm: token_bucket
+      limit: 10
+      window-seconds: 60
+      identity: ip
+
+    - path: /api/v1/orders
+      algorithm: sliding_window
+      limit: 100
+      window-seconds: 60
+      identity: user
+
+    - path: /api/**
+      algorithm: token_bucket
+      limit: 50
+      window-seconds: 60
+      identity: ip

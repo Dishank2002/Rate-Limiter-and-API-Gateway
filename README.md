@@ -250,11 +250,3 @@ src/main/java/com/gateway/
 ```
 
 ---
-
-## Environment Variables
-
-| Variable | Default | Description |
-|----------|---------|-------------|
-| `REDIS_HOST` | `localhost` | Redis hostname |
-| `REDIS_PORT` | `6379` | Redis port |
-| `SERVER_PORT` | `8080` | Gateway HTTP port |
